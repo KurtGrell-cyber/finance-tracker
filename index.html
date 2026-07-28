@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ledgerly — Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="head">
+      <div class="brand">💰 <b>Ledgerly</b></div>
+      <p class="muted">Your money, at a glance.</p>
+    </header>
+
+    <!-- Summary -->
+    <section class="summary">
+      <div class="sum-card balance">
+        <span class="s-label">Total balance</span>
+        <b id="balance">$0.00</b>
+      </div>
+      <div class="sum-card">
+        <span class="s-label">▲ Income</span>
+        <b id="income" class="income">$0.00</b>
+      </div>
+      <div class="sum-card">
+        <span class="s-label">▼ Expenses</span>
+        <b id="expense" class="expense">$0.00</b>
+      </div>
+    </section>
+
+    <div class="grid">
+      <!-- Left: chart + form -->
+      <div class="col">
+        <section class="card chart-card">
+          <h3>Spending by category</h3>
+          <canvas id="donut" height="220"></canvas>
+          <ul id="legend" class="legend"></ul>
+        </section>
+
+        <section class="card">
+          <h3>Add transaction</h3>
+          <form id="form" class="form">
+            <input id="desc" placeholder="Description" required />
+            <div class="row">
+              <input id="amount" type="number" step="0.01" min="0" placeholder="Amount" required />
+              <select id="type">
+                <option value="expense">Expense</option>
+                <option value="income">Income</option>
+              </select>
+            </div>
+            <select id="category">
+              <option>Food</option><option>Rent</option><option>Transport</option>
+              <option>Shopping</option><option>Bills</option><option>Salary</option>
+              <option>Freelance</option><option>Other</option>
+            </select>
+            <button type="submit" class="btn-add">+ Add transaction</button>
+          </form>
+        </section>
+      </div>
+
+      <!-- Right: transactions -->
+      <section class="card tx-card">
+        <div class="tx-head"><h3>Transactions</h3><span id="count" class="muted small">0 items</span></div>
+        <ul id="list" class="tx-list"></ul>
+      </section>
+    </div>
+
+    <footer class="foot">Data stored locally in your browser · Built by <a href="https://github.com/KurtGrell-cyber">Kurt Grell</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
