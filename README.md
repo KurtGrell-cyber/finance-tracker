@@ -11,7 +11,7 @@ A clean personal-finance tracker: log income and expenses, see your balance upda
   <img src="https://img.shields.io/badge/localStorage-persistent-10B981?style=for-the-badge" alt="localStorage" />
 </p>
 
-<a href="https://kurtgrell-cyber.github.io/finance-tracker/"><img src="https://img.shields.io/badge/%F0%9F%94%97_Live_Demo-Open_it_live-22C55E?style=for-the-badge" alt="Live Demo" /></a>
+<a href="https://kurtgrell-cyber.github.io/ledgerly/"><img src="https://img.shields.io/badge/%F0%9F%94%97_Live_Demo-Open_it_live-22C55E?style=for-the-badge" alt="Live Demo" /></a>
 
 
 <img src="docs/screenshot.png" width="100%" alt="Ledgerly finance tracker" />
@@ -38,8 +38,8 @@ A clean personal-finance tracker: log income and expenses, see your balance upda
 ## ▶️ Run it locally
 
 ```bash
-git clone https://github.com/KurtGrell-cyber/finance-tracker.git
-cd finance-tracker
+git clone https://github.com/KurtGrell-cyber/ledgerly.git
+cd ledgerly
 python -m http.server 8080   # → http://localhost:8080
 ```
 
@@ -48,7 +48,7 @@ Or open `index.html`. (First run seeds a few demo transactions so the app looks 
 ## 📂 Structure
 
 ```
-finance-tracker/
+ledgerly/
 ├── index.html      # summary, form, chart, list
 ├── style.css       # theme & components
 ├── script.js       # state, localStorage, Canvas donut
