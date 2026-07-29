@@ -11,6 +11,9 @@ A clean personal-finance tracker: log income and expenses, see your balance upda
   <img src="https://img.shields.io/badge/localStorage-persistent-10B981?style=for-the-badge" alt="localStorage" />
 </p>
 
+<a href="https://kurtgrell-cyber.github.io/finance-tracker/"><img src="https://img.shields.io/badge/%F0%9F%94%97_Live_Demo-Open_it_live-22C55E?style=for-the-badge" alt="Live Demo" /></a>
+
+
 <img src="docs/screenshot.png" width="100%" alt="Ledgerly finance tracker" />
 
 </div>
